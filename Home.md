@@ -13,6 +13,7 @@ Generate a provisioning script for your app:
 Execute the script:
 
     $ curl "https://provisioning.sh?uuid=5a05c042-0a3a-4d75-9901-4e9f5a6d3631" | bash
+    $ sudo chmod +x /usr/local/bin/provisioning.sh
 
 Deploy your app:
 

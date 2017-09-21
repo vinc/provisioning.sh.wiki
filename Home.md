@@ -1,15 +1,29 @@
-    $ firefox https://provisioning.sh
+## Usage
+
+Create an app:
 
     $ rails new example
     $ cd example
     $ git commit
+
+Generate a provisioning script for your app:
+
+    $ firefox https://provisioning.sh
+
+Execute the script:
+
     $ curl "https://provisioning.sh?uuid=5a05c042-0a3a-4d75-9901-4e9f5a6d3631" | bash
+
+Deploy your app:
+
     $ git push dokku
+
+## CLI
+
+Installation:
 
     $ sudo curl "https://get.provisioning.sh" > /usr/local/bin/provisioning.sh
 
-    $ rails new example
-    $ cd example
-    $ git commit
+Usage:
+
     $ provisioning.sh uuid=5a05c042-0a3a-4d75-9901-4e9f5a6d3631 | bash
-    $ git push dokku

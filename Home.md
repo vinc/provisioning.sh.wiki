@@ -18,7 +18,7 @@ Deploy your app:
 
     $ git push dokku
 
-## CLI
+## Alternative client
 
 Installation:
 
@@ -29,7 +29,7 @@ Usage:
 
     $ provisioning.sh uuid=5a05c042-0a3a-4d75-9901-4e9f5a6d3631 | bash
 
-## Gem
+## Alternative gem
 
 Installation:
 

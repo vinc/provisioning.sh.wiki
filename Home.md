@@ -28,3 +28,14 @@ Installation:
 Usage:
 
     $ provisioning.sh uuid=5a05c042-0a3a-4d75-9901-4e9f5a6d3631 | bash
+
+## Gem
+
+Installation:
+
+    $ gem install provisioning
+
+Usage:
+
+    $ curl "https://provisioning.sh/config.json?uuid=5a05c042-0a3a-4d75-9901-4e9f5a6d3631" > config.json
+    $ provision config.json

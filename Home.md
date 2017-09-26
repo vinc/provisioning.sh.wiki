@@ -2,9 +2,7 @@
 
 Simplified form:
 
-- Platform domain
-- App domain: may be the same as platform, www subdomain implied
-- App name: derived from domain
+- App domain
 - Services: mongodb, postresql, redis
 - Providers:
   - Platform: dokku (1x1GB server), flynn (3x2GB servers)

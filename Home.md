@@ -10,6 +10,7 @@ Simplified setup.
   - Platform: dokku (1x1GB server), flynn (3x2GB servers)
   - Cloud: aws, digitalocean (link to credentials page)
 
-
-    $ export DIGITALOCEAN_TOKEN=xxxx # or AWS
-    $ curl -Ls https://provisioning.sh?uuid=xxxx | bash
+```bash
+$ export DIGITALOCEAN_TOKEN=xxxx # or AWS
+$ curl -Ls https://provisioning.sh?uuid=xxxx | bash
+```
